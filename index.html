@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Survey Redirect</title>
+</head>
+<body>
+  <p>Weiterleitung zur Umfrage ...</p>
+
+  <script>
+    const links = [
+      "https://www.google.de",
+      "https://www.youtube.com",
+      "https://wikipedia.com",
+      "https://github.com"
+    ];
+
+    const i = Math.floor(Math.random() * links.length);
+    window.location.replace(links[i]);
+  </script>
+
+  <noscript>
+    JavaScript ist deaktiviert. Bitte aktiviere JavaScript.
+  </noscript>
+</body>
+</html>
